@@ -1,7 +1,7 @@
 import {
   SiNodedotjs, SiExpress, SiTypescript, SiPostgresql, SiPrisma, SiRedis,
   SiNextdotjs, SiReact, SiExpo, SiTailwindcss, SiMongodb, SiSupabase,
-  SiVercel, SiCloudflare, SiGithub, SiPython, SiFastapi, SiOpenai,
+  SiVercel, SiCloudflare, SiGithub, SiPython, SiFastapi, SiOpenai as SiAI,
   SiRailway, SiFramer, SiGreensock, SiThreedotjs,
 } from "react-icons/si";
 
@@ -20,7 +20,7 @@ export const TECH_STACK = [
   { name: "Supabase", icon: SiSupabase, color: "#3ECF8E" },
   { name: "Python", icon: SiPython, color: "#3776AB" },
   { name: "FastAPI", icon: SiFastapi, color: "#009688" },
-  { name: "Gemini / OpenAI", icon: SiOpenai, color: "#412991" },
+  { name: "Gemini / OpenAI", icon: SiOpenai as SiAI, color: "#412991" },
   { name: "Cloudflare", icon: SiCloudflare, color: "#F38020" },
   { name: "Vercel", icon: SiVercel, color: "#000000" },
   { name: "GitHub", icon: SiGithub, color: "#181717" },
